@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gonzalo Vanegas · Ingeniero de datos e Inteligencia Artificial</title>
-  <meta name="description" content="Ingeniero de datos y especialista en Inteligencia Artificial: modelado en BigQuery con Dataform, calidad del dato, informes BI dentro de aplicaciones, asistentes de IA y automatización con Python.">
+  <meta name="description" content="Ingeniero de datos y especialista en Inteligencia Artificial: modelado en BigQuery con Dataform, calidad del dato, asistentes de IA y automatización con Python.">
   <meta name="theme-color" content="#050a12">
   <meta property="og:title" content="Gonzalo Vanegas · Ingeniero de datos e Inteligencia Artificial">
-  <meta property="og:description" content="Del registro en la aplicación al indicador que usa el negocio: BigQuery, Dataform, informes BI, IA y automatización.">
+  <meta property="og:description" content="Del registro en la aplicación al indicador que usa el negocio: BigQuery, Dataform, IA y automatización.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gvanegasc268.github.io/">
   <meta property="og:image" content="https://gvanegasc268.github.io/img/og.jpg">
@@ -77,12 +77,11 @@
           <h1 class="nombre" aria-label="Gonzalo Vanegas"><span class="nombre__linea">Gonzalo</span> <span class="nombre__linea nombre__linea--degradado">Vanegas</span></h1>
           <p class="rol revelar" style="--retraso:.35s">Ingeniero de datos <span class="rol__punto">·</span> Especialista en Inteligencia Artificial</p>
           <p class="maquina revelar" style="--retraso:.5s" aria-live="off">
-            <span class="maquina__texto" data-frases='["Modelo datos en BigQuery con Dataform.","Pruebo cada cifra contra su fuente.","Construyo informes BI dentro de las aplicaciones.","Integro asistentes de IA a los procesos.","Automatizo envíos, códigos únicos y QR con Python."]'>Modelo datos en BigQuery con Dataform.</span><span class="maquina__cursor" aria-hidden="true"></span>
+            <span class="maquina__texto" data-frases='["Modelado de datos en BigQuery","Pipelines con Dataform","Pruebas de calidad de datos","IA aplicada a procesos","Automatización con Python"]'>Modelado de datos en BigQuery</span><span class="maquina__cursor" aria-hidden="true"></span>
           </p>
           <p class="portada__resumen revelar" style="--retraso:.6s">
-            Llevo la información de la operación hasta el indicador que usa el negocio: la modelo por capas,
-            la pruebo contra la fuente, la publico en informes dentro de las aplicaciones y la conecto con
-            inteligencia artificial.
+            Diseño y mantengo modelos de datos en BigQuery con Dataform, con pruebas de calidad en cada capa.
+            También integro asistentes de IA y automatizo procesos con Python.
           </p>
           <div class="portada__acciones revelar" style="--retraso:.75s">
             <a class="boton boton--brillo magnetico" href="#proyectos">Ver proyectos <svg class="icono"><use href="#i-flecha"/></svg></a>
@@ -183,8 +182,8 @@
             </article>
             <article class="pilar brillo revelar" style="--retraso:.16s">
               <svg class="pilar__icono"><use href="#i-grafica"/></svg>
-              <h3>BI dentro de las aplicaciones</h3>
-              <p>Informes que leen una foto ya calculada cada madrugada: rápidos, sin SQL en el navegador y con el linaje de cada cifra a la vista.</p>
+              <h3>Datos listos para consumo</h3>
+              <p>Indicadores calculados cada madrugada en BigQuery, rápidos de consultar y con el origen de cada cifra a la vista.</p>
             </article>
             <article class="pilar brillo revelar" style="--retraso:.2s">
               <svg class="pilar__icono"><use href="#i-rayo"/></svg>
@@ -214,7 +213,7 @@
             <button class="etapa" role="tab" id="et-1" aria-controls="det-1" aria-selected="false" tabindex="-1"><span class="etapa__nodo"><svg><use href="#i-ingesta"/></svg></span><span class="etapa__num">02</span><span class="etapa__nombre">Ingesta</span><span class="etapa__tec">BigQuery · bronze</span></button>
             <button class="etapa" role="tab" id="et-2" aria-controls="det-2" aria-selected="false" tabindex="-1"><span class="etapa__nodo"><svg><use href="#i-capas"/></svg></span><span class="etapa__num">03</span><span class="etapa__nombre">Modelado</span><span class="etapa__tec">Dataform · silver</span></button>
             <button class="etapa" role="tab" id="et-3" aria-controls="det-3" aria-selected="false" tabindex="-1"><span class="etapa__nodo"><svg><use href="#i-check"/></svg></span><span class="etapa__num">04</span><span class="etapa__nombre">Publicación</span><span class="etapa__tec">gold · corrida diaria</span></button>
-            <button class="etapa" role="tab" id="et-4" aria-controls="det-4" aria-selected="false" tabindex="-1"><span class="etapa__nodo"><svg><use href="#i-pantalla"/></svg></span><span class="etapa__num">05</span><span class="etapa__nombre">Consumo</span><span class="etapa__tec">Informes BI · IA</span></button>
+            <button class="etapa" role="tab" id="et-4" aria-controls="det-4" aria-selected="false" tabindex="-1"><span class="etapa__nodo"><svg><use href="#i-pantalla"/></svg></span><span class="etapa__num">05</span><span class="etapa__nombre">Consumo</span><span class="etapa__tec">Aplicaciones · IA</span></button>
           </div>
           <div class="tuberia__avance" aria-hidden="true"><span></span></div>
 
@@ -295,7 +294,7 @@
           <div class="arquitectura__lienzo" tabindex="0" aria-label="Diagrama de arquitectura; desliza para verlo completo">
             <svg class="mapa" viewBox="-14 0 1248 582" role="img" aria-labelledby="mapa-titulo mapa-desc">
               <title id="mapa-titulo">Arquitectura del dato</title>
-              <desc id="mapa-desc">Las aplicaciones web guardan registros validados en Firestore; una exportación diaria los carga a bronze en BigQuery; Dataform los tipa y limpia en silver, donde las pruebas de cuadre y claves deciden si gold se publica; una corrida diaria lee gold y guarda la foto de cada informe, que muestran los Informes BI con su Control del dato; Looker Studio lee gold directamente.</desc>
+              <desc id="mapa-desc">Las aplicaciones web guardan registros validados en Firestore; una exportación diaria los carga a bronze en BigQuery; Dataform los tipa y limpia en silver, donde las pruebas de cuadre y claves deciden si gold se publica; una corrida diaria lee gold y guarda la foto de cada informe, que muestran las aplicaciones con su Control del dato; Looker Studio lee gold directamente.</desc>
               <defs>
                 <linearGradient id="g-principal" x1="0" x2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
                 <marker id="m-base" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
@@ -368,7 +367,7 @@
                 <g class="nodo nodo--gold" data-id="gold" tabindex="0"><rect class="nodo__halo" x="780" y="194" width="160" height="62" rx="13"/><rect class="nodo__caja" x="780" y="194" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="791" cy="205" r="3"/><text class="nodo__titulo" x="860" y="222">Gold</text><text class="nodo__sub" x="860" y="240">vistas de negocio</text></g>
                 <g class="nodo nodo--job" data-id="corrida" tabindex="0"><rect class="nodo__halo" x="780" y="374" width="160" height="62" rx="13"/><rect class="nodo__caja" x="780" y="374" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="791" cy="385" r="3"/><text class="nodo__titulo" x="860" y="402">Corrida diaria</text><text class="nodo__sub" x="860" y="420">3:00 a. m. · SQL</text></g>
                 <g class="nodo nodo--looker" data-id="looker" tabindex="0"><rect class="nodo__halo" x="1030" y="64" width="160" height="62" rx="13"/><rect class="nodo__caja" x="1030" y="64" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="1041" cy="75" r="3"/><text class="nodo__titulo" x="1110" y="92">Looker Studio</text><text class="nodo__sub" x="1110" y="110">tableros</text></g>
-                <g class="nodo nodo--app" data-id="bi" tabindex="0"><rect class="nodo__halo" x="1030" y="194" width="160" height="62" rx="13"/><rect class="nodo__caja" x="1030" y="194" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="1041" cy="205" r="3"/><text class="nodo__titulo" x="1110" y="222">Informes BI</text><text class="nodo__sub" x="1110" y="240">pantalla de la app</text></g>
+                <g class="nodo nodo--app" data-id="bi" tabindex="0"><rect class="nodo__halo" x="1030" y="194" width="160" height="62" rx="13"/><rect class="nodo__caja" x="1030" y="194" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="1041" cy="205" r="3"/><text class="nodo__titulo" x="1110" y="222">Pantalla</text><text class="nodo__sub" x="1110" y="240">pantalla de la app</text></g>
                 <g class="nodo nodo--fs" data-id="foto" tabindex="0"><rect class="nodo__halo" x="1030" y="374" width="160" height="62" rx="13"/><rect class="nodo__caja" x="1030" y="374" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="1041" cy="385" r="3"/><text class="nodo__titulo" x="1110" y="402">Foto del informe</text><text class="nodo__sub" x="1110" y="420">ya calculada</text></g>
                 <g class="nodo nodo--app" data-id="control" tabindex="0"><rect class="nodo__halo" x="1030" y="499" width="160" height="62" rx="13"/><rect class="nodo__caja" x="1030" y="499" width="160" height="62" rx="13"/><circle class="nodo__punto" cx="1041" cy="510" r="3"/><text class="nodo__titulo" x="1110" y="527">Control del dato</text><text class="nodo__sub" x="1110" y="545">linaje por cifra</text></g>
               </g>
@@ -482,7 +481,7 @@
               </div>
               <p class="cargo__periodo"><span class="pulso"></span> 2025 – hoy</p>
             </div>
-            <p class="cargo__resumen">Grupo empresarial agroindustrial. Trabajo de punta a punta en seis aplicaciones internas: modelos en BigQuery, pruebas de calidad, informes BI dentro de las aplicaciones y la base de conocimiento de sus asistentes de IA.</p>
+            <p class="cargo__resumen">Grupo empresarial agroindustrial. Trabajo de punta a punta en seis aplicaciones internas: modelos en BigQuery, pruebas de calidad y la base de conocimiento de sus asistentes de IA.</p>
 
             <div class="frentes">
               <article class="frente brillo revelar"><svg><use href="#i-billetera"/></svg><h4>Finanzas</h4><p>Modelos de cartera por edades, consolidados por canal y por cliente, cuentas por pagar y ventas semanales. Informe de ventas con comparativo de hasta cuatro semanas de cualquier año, mezcla de producto por sede y mapa de calor.</p></article>
@@ -508,7 +507,7 @@
           <div class="grupos">
             <div class="grupo revelar"><h3><svg><use href="#i-db"/></svg> Datos</h3><ul class="chips"><li>SQL · BigQuery</li><li>Dataform</li><li>Modelado por capas</li><li>Pruebas de calidad</li><li>Conciliación</li></ul></div>
             <div class="grupo revelar" style="--retraso:.06s"><h3><svg><use href="#i-ia"/></svg> Inteligencia Artificial</h3><ul class="chips"><li>Vertex AI</li><li>Gemini</li><li>Asistentes en aplicaciones</li><li>Bases de conocimiento</li></ul></div>
-            <div class="grupo revelar" style="--retraso:.12s"><h3><svg><use href="#i-grafica"/></svg> BI y visualización</h3><ul class="chips"><li>Informes BI en aplicaciones</li><li>Looker Studio</li><li>Indicadores y tableros</li></ul></div>
+            <div class="grupo revelar" style="--retraso:.12s"><h3><svg><use href="#i-grafica"/></svg> BI y visualización</h3><ul class="chips"><li>Modelado dimensional</li><li>Looker Studio</li><li>Indicadores y tableros</li></ul></div>
             <div class="grupo revelar" style="--retraso:.18s"><h3><svg><use href="#i-pantalla"/></svg> Desarrollo</h3><ul class="chips"><li>Python</li><li>FastAPI</li><li>Vue 3</li><li>JavaScript</li><li>Tailwind CSS</li><li>pytest</li></ul></div>
             <div class="grupo revelar" style="--retraso:.24s"><h3><svg><use href="#i-rama"/></svg> Nube y entrega</h3><ul class="chips"><li>Google Cloud</li><li>Firestore</li><li>Cloud Run</li><li>Cloud Scheduler</li><li>Git</li><li>GitLab CI/CD</li><li>GitHub Actions</li></ul></div>
             <div class="grupo revelar" style="--retraso:.3s"><h3><svg><use href="#i-rayo"/></svg> Automatización</h3><ul class="chips"><li>SMTP</li><li>WhatsApp Cloud API</li><li>APIs REST</li><li>Códigos QR</li></ul></div>
@@ -536,7 +535,7 @@
         <div class="contacto__tarjeta revelar">
           <p class="sobretitulo sobretitulo--suelto">Contacto</p>
           <h2>¿Construimos algo <span class="degradado">con tus datos?</span></h2>
-          <p>Modelos de datos, informes BI, asistentes de IA o automatización de procesos: cuéntame qué necesitas.</p>
+          <p>Modelos de datos, asistentes de IA o automatización de procesos: cuéntame qué necesitas.</p>
           <div class="contacto__acciones">
             <a class="boton boton--brillo magnetico" href="https://github.com/gvanegasc268"><svg class="icono"><use href="#i-github"/></svg> github.com/gvanegasc268</a>
             <a class="boton boton--vidrio magnetico" href="#proyectos">Ver proyectos</a>
