@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gonzalo Vanegas · Profesional de datos</title>
+  <meta name="description" content="Profesional de datos: modelado en BigQuery con Dataform, informes BI en aplicaciones web y automatización con Python.">
+  <meta property="og:title" content="Gonzalo Vanegas · Profesional de datos">
+  <meta property="og:description" content="Modelado en BigQuery con Dataform, informes BI en aplicaciones web y automatización con Python.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gvanegasc268.github.io/">
+  <meta property="og:image" content="https://gvanegasc268.github.io/img/proyecto-qr.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="barra">
+    <nav class="contenedor barra__fila" aria-label="Principal">
+      <a class="monograma" href="#inicio" aria-label="Inicio">GV</a>
+      <ul class="barra__enlaces">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a class="barra__cta" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" id="inicio">
+      <div class="contenedor">
+        <p class="sobretitulo">Analytics Engineering · BI · Automatización</p>
+        <h1>Gonzalo Vanegas</h1>
+        <p class="rol">Profesional de datos</p>
+        <p class="portada__texto">
+          Llevo los datos de la operación hasta el indicador que usa el negocio. Modelo capas en BigQuery con Dataform,
+          escribo pruebas que frenan cualquier número que no cuadre con la fuente y construyo los informes dentro de las
+          aplicaciones donde las áreas los consultan todos los días. También automatizo procesos con Python.
+        </p>
+        <div class="portada__acciones">
+          <a class="boton boton--principal" href="#proyectos">Ver proyectos</a>
+          <a class="boton" href="https://github.com/gvanegasc268">
+            <svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
+        <dl class="cifras">
+          <div><dt>1 año</dt><dd>de experiencia profesional en datos</dd></div>
+          <div><dt>6 aplicaciones</dt><dd>internas en las que he desarrollado informes y funciones</dd></div>
+          <div><dt>4 áreas</dt><dd>finanzas, compras, mantenimiento y producción</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="seccion" id="proyectos">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="sobretitulo">Proyectos</p>
+          <h2>Automatización de envíos y códigos únicos</h2>
+          <p>
+            Tres piezas de un mismo flujo: generar un código único con su QR para cada persona y entregárselo por correo
+            y por WhatsApp, con control de cada envío. Código abierto, con pruebas automáticas y documentación.
+          </p>
+        </header>
+
+        <div class="proyectos">
+          <article class="proyecto">
+            <a class="proyecto__imagen" href="https://gvanegasc268.github.io/generador-codigos-qr/" tabindex="-1" aria-hidden="true">
+              <img src="img/proyecto-qr.webp" width="960" height="599" alt="" loading="lazy">
+            </a>
+            <div class="proyecto__cuerpo">
+              <h3>Códigos únicos con QR</h3>
+              <p>
+                Un código irrepetible y su QR por persona, desde CSV o Excel. El dígito de control detecta cualquier error de
+                digitación sin consultar la base, y volver a procesar la lista no le cambia el código a nadie. Incluye página
+                web para generar y validar.
+              </p>
+              <ul class="etiquetas">
+                <li>Python</li><li>JavaScript</li><li>GitHub Pages</li><li>pytest</li>
+              </ul>
+              <div class="proyecto__enlaces">
+                <a class="boton boton--chico boton--principal" href="https://gvanegasc268.github.io/generador-codigos-qr/">Demo en vivo</a>
+                <a class="boton boton--chico" href="https://github.com/gvanegasc268/generador-codigos-qr">Código</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proyecto">
+            <a class="proyecto__imagen" href="https://github.com/gvanegasc268/envio-correos-automatizado" tabindex="-1" aria-hidden="true">
+              <img src="img/proyecto-correos.webp" width="960" height="600" alt="" loading="lazy">
+            </a>
+            <div class="proyecto__cuerpo">
+              <h3>Envío automatizado de correos</h3>
+              <p>
+                Correos personalizados con plantilla y el QR de cada persona incrustado y adjunto. Modo de prueba por defecto,
+                reintentos solo ante fallas pasajeras, informe de entrega fila por fila y ningún reenvío si la corrida se
+                interrumpe.
+              </p>
+              <ul class="etiquetas">
+                <li>Python</li><li>SMTP</li><li>Jinja2</li><li>pytest</li>
+              </ul>
+              <div class="proyecto__enlaces">
+                <a class="boton boton--chico boton--principal" href="https://github.com/gvanegasc268/envio-correos-automatizado">Ver proyecto</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proyecto">
+            <a class="proyecto__imagen" href="https://github.com/gvanegasc268/envio-whatsapp-automatizado" tabindex="-1" aria-hidden="true">
+              <img src="img/proyecto-whatsapp.webp" width="960" height="600" alt="" loading="lazy">
+            </a>
+            <div class="proyecto__cuerpo">
+              <h3>Envío automatizado por WhatsApp</h3>
+              <p>
+                Plantillas aprobadas con imagen por la API oficial de Meta. Normaliza números escritos de cualquier forma,
+                respeta los límites de velocidad, se detiene ante errores de la cuenta y guarda el id de cada mensaje para
+                seguir su entrega.
+              </p>
+              <ul class="etiquetas">
+                <li>Python</li><li>WhatsApp Cloud API</li><li>REST</li><li>pytest</li>
+              </ul>
+              <div class="proyecto__enlaces">
+                <a class="boton boton--chico boton--principal" href="https://github.com/gvanegasc268/envio-whatsapp-automatizado">Ver proyecto</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alterna" id="experiencia">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="sobretitulo">Experiencia</p>
+          <h2>Profesional de datos · Integrativa</h2>
+          <p class="periodo">2025 – hoy</p>
+          <p>
+            Equipo de datos de un grupo empresarial agroindustrial. Trabajo de punta a punta: desde los registros que se
+            capturan en las aplicaciones hasta el informe que consulta cada área.
+          </p>
+        </header>
+
+        <div class="frentes">
+          <article class="frente">
+            <h3>Finanzas</h3>
+            <p>Modelos de cartera por edades, consolidados por canal y por cliente, cuentas por pagar y ventas semanales. Informe de ventas con comparativo de hasta cuatro semanas de cualquier año, mezcla de producto por sede y mapa de calor.</p>
+          </article>
+          <article class="frente">
+            <h3>Compras</h3>
+            <p>Informe de compras con hojas de indicadores, variaciones y compras aprobadas, cada una alimentada por su vista de datos.</p>
+          </article>
+          <article class="frente">
+            <h3>Mantenimiento</h3>
+            <p>Tablero de control de mantenimiento y reporte por vehículo, con pruebas de cuadre dentro del modelo de datos.</p>
+          </article>
+          <article class="frente">
+            <h3>Producción</h3>
+            <p>Consumo de agua por punto, galpón y lote; agua y alimento por día; modelos de producción, temperatura y humedad, y limpieza y desinfección con pruebas de calidad. Visor del soporte de cada entrada de almacén.</p>
+          </article>
+          <article class="frente">
+            <h3>Integración de datos</h3>
+            <p>Exportación de las bases operativas de las aplicaciones (Firestore) a BigQuery, para que todo el histórico quede disponible para análisis.</p>
+          </article>
+        </div>
+
+        <div class="practicas">
+          <h3>Cómo trabajo</h3>
+          <ul>
+            <li><strong>Arquitectura por capas</strong> (bronze, silver y gold) en BigQuery, versionada con Dataform y Git.</li>
+            <li><strong>Pruebas dentro de cada modelo:</strong> cuadre contra la fuente y claves únicas. Si un número no cuadra, no se publica.</li>
+            <li><strong>Conciliación</strong> de cada informe contra su reporte de referencia, con el mismo periodo, filtros y corte.</li>
+            <li><strong>Cambios revisados</strong> por merge request y desplegados por ambientes: desarrollo primero, producción después.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="habilidades">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="sobretitulo">Habilidades</p>
+          <h2>Herramientas con las que trabajo</h2>
+        </header>
+        <div class="habilidades">
+          <div class="grupo">
+            <h3>Datos</h3>
+            <ul class="etiquetas"><li>SQL · BigQuery</li><li>Dataform</li><li>Modelado por capas</li><li>Pruebas de calidad de datos</li><li>Conciliación</li></ul>
+          </div>
+          <div class="grupo">
+            <h3>BI y visualización</h3>
+            <ul class="etiquetas"><li>Informes BI en aplicaciones web</li><li>Looker Studio</li><li>Indicadores y tableros</li></ul>
+          </div>
+          <div class="grupo">
+            <h3>Desarrollo</h3>
+            <ul class="etiquetas"><li>Python</li><li>FastAPI</li><li>Vue 3</li><li>JavaScript</li><li>Tailwind CSS</li><li>pytest</li></ul>
+          </div>
+          <div class="grupo">
+            <h3>Nube y entrega</h3>
+            <ul class="etiquetas"><li>Google Cloud</li><li>Firestore</li><li>Cloud Run</li><li>Cloud Storage</li><li>Git</li><li>GitLab CI/CD</li><li>GitHub Actions</li></ul>
+          </div>
+          <div class="grupo">
+            <h3>Automatización</h3>
+            <ul class="etiquetas"><li>SMTP</li><li>WhatsApp Cloud API</li><li>APIs REST</li><li>Códigos QR</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="contenedor contacto__fila">
+        <div>
+          <h2>¿Trabajamos juntos?</h2>
+          <p>Modelos de datos, informes BI o automatización de procesos: cuéntame qué necesitas.</p>
+        </div>
+        <a class="boton boton--claro" href="https://github.com/gvanegasc268">github.com/gvanegasc268</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">© 2026 Gonzalo Vanegas</div>
+  </footer>
+</body>
+</html>
