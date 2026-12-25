@@ -383,11 +383,31 @@
       <div class="contenedor">
         <header class="cabecera revelar">
           <p class="sobretitulo"><span>03</span> Proyectos</p>
-          <h2>Automatización de envíos <span class="degradado">y códigos únicos.</span></h2>
-          <p>Tres piezas de un mismo flujo: generar un código único con su QR para cada persona y entregárselo por correo y por WhatsApp, con control de cada envío. Código abierto, con pruebas automáticas y documentación.</p>
+          <h2>IA local <span class="degradado">y automatización de envíos.</span></h2>
+          <p>Un analista de datos con un modelo de lenguaje que corre sin conexión, y tres piezas de un mismo flujo: generar un código único con su QR para cada persona y entregárselo por correo y por WhatsApp, con control de cada envío. Código abierto, con pruebas automáticas y documentación.</p>
         </header>
 
-        <ol class="flujo revelar" aria-label="Cómo se conectan los proyectos">
+        <article class="proyecto proyecto--destacado revelar">
+          <a class="proyecto__ventana" href="https://github.com/gvanegasc268/analista-local-ia" tabindex="-1" aria-hidden="true">
+            <div class="ventana__barra"><span class="punto punto--r"></span><span class="punto punto--a"></span><span class="punto punto--v"></span></div>
+            <img src="img/proyecto-analista.webp" width="1200" height="750" alt="" loading="lazy">
+          </a>
+          <div class="proyecto__cuerpo">
+            <p class="proyecto__tipo"><svg><use href="#i-ia"/></svg> Python · llama.cpp · DuckDB</p>
+            <h3>Analista de datos con IA local</h3>
+            <p>Responde preguntas en español sobre los estados financieros de 36.504 empresas colombianas, sin que un solo dato salga del equipo. El modelo no escribe cifras ni SQL: llena un plan que el código valida, calcula y explica.</p>
+            <ul class="logros">
+              <li>94 de 100 preguntas reservadas correctas, en 0,6 segundos (mediana) y sin tarjeta gráfica dedicada</li>
+              <li>Modelo de 547 MB ajustado con LoRA en un portátil, con ejemplos generados desde los datos reales</li>
+              <li>116 pruebas automáticas y cada cifra con el SQL que la calculó</li>
+            </ul>
+            <div class="proyecto__enlaces">
+              <a class="boton boton--brillo boton--chico" href="https://github.com/gvanegasc268/analista-local-ia"><svg class="icono"><use href="#i-github"/></svg> Ver proyecto</a>
+            </div>
+          </div>
+        </article>
+
+        <ol class="flujo revelar" aria-label="Cómo se conectan los proyectos de envíos">
           <li><svg><use href="#i-qr"/></svg> Código + QR</li>
           <li class="flujo__flecha" aria-hidden="true"></li>
           <li><svg><use href="#i-correo"/></svg> Correo</li>
@@ -506,7 +526,7 @@
           </header>
           <div class="grupos">
             <div class="grupo revelar"><h3><svg><use href="#i-db"/></svg> Datos</h3><ul class="chips"><li>SQL · BigQuery</li><li>Dataform</li><li>Modelado por capas</li><li>Pruebas de calidad</li><li>Conciliación</li></ul></div>
-            <div class="grupo revelar" style="--retraso:.06s"><h3><svg><use href="#i-ia"/></svg> Inteligencia Artificial</h3><ul class="chips"><li>Vertex AI</li><li>Gemini</li><li>Asistentes en aplicaciones</li><li>Bases de conocimiento</li></ul></div>
+            <div class="grupo revelar" style="--retraso:.06s"><h3><svg><use href="#i-ia"/></svg> Inteligencia Artificial</h3><ul class="chips"><li>Vertex AI</li><li>Gemini</li><li>Asistentes en aplicaciones</li><li>Bases de conocimiento</li><li>Modelos locales con llama.cpp</li><li>Ajuste fino con LoRA</li></ul></div>
             <div class="grupo revelar" style="--retraso:.12s"><h3><svg><use href="#i-grafica"/></svg> BI y visualización</h3><ul class="chips"><li>Modelado dimensional</li><li>Looker Studio</li><li>Indicadores y tableros</li></ul></div>
             <div class="grupo revelar" style="--retraso:.18s"><h3><svg><use href="#i-pantalla"/></svg> Desarrollo</h3><ul class="chips"><li>Python</li><li>FastAPI</li><li>Vue 3</li><li>JavaScript</li><li>Tailwind CSS</li><li>pytest</li></ul></div>
             <div class="grupo revelar" style="--retraso:.24s"><h3><svg><use href="#i-rama"/></svg> Nube y entrega</h3><ul class="chips"><li>Google Cloud</li><li>Firestore</li><li>Cloud Run</li><li>Cloud Scheduler</li><li>Git</li><li>GitLab CI/CD</li><li>GitHub Actions</li></ul></div>
